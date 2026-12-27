@@ -1,0 +1,1 @@
+import{n as e}from"./mermaidRender-BlL8524Q.js";import{i as t,n}from"./diagramMessages-DyZmh1rs.js";var r=e=>window.parent.postMessage(e,window.location.origin);window.addEventListener(`message`,i=>{if(!n(i,window.parent,window.location.origin))return;let a=t(i.data);a&&e(a.source).then(e=>r({type:`svg`,id:a.id,svg:e}),()=>r({type:`error`,id:a.id}))}),r({type:`ready`});
