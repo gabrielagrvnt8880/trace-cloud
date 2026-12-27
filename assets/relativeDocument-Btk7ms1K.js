@@ -1,0 +1,1 @@
+function e(e,t){let n=e.startsWith(`/`),r=n?[]:t.split(`/`).slice(0,-1);for(let t of(n?e.slice(1):e).split(`/`)){let e;try{e=decodeURIComponent(t)}catch{return}if(!e||/[\\/:]/.test(e)||e.includes(`\0`))return;if(e===`..`){if(!r.length)return;r.pop()}else e!==`.`&&r.push(e)}return r.join(`/`)}export{e as t};
