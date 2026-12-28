@@ -1,1 +1,0 @@
-import{i as e}from"./rolldown-runtime-9C0vUP4u.js";import{En as t,jn as n}from"./index-BZvXDTPi.js";var r=e(n(),1),i=`(max-width: 599px)`,a=e=>{let t=matchMedia(i);return t.addEventListener(`change`,e),()=>t.removeEventListener(`change`,e)},o=()=>(0,r.useSyncExternalStore)(a,()=>t().phoneLayout&&matchMedia(i).matches);export{o as t};
